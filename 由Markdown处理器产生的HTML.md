@@ -35,7 +35,7 @@
 
 <p><a href="http://example.com">連結</a>。</p>
 
-<p><img alt="圖" title="icon" src="Icon-pictures.png" /></p>
+<p><img alt="圖" title="icon" src="https://upload.wikimedia.org/wikipedia/commons/4/48/Markdown-mark.svg" /></p>
 
 <blockquote>
 <p>Markdown使用電郵用字元「&gt;」來引用。</p>
@@ -80,7 +80,7 @@
 
 <p><a href="http://example.com">連結</a>。</p>
 
-<p><img alt="圖" title="icon" src="Icon-pictures.png" /></p>
+<p><img alt="圖" title="icon" src="https://upload.wikimedia.org/wikipedia/commons/4/48/Markdown-mark.svg" /></p>
 
 <blockquote>
 <p>Markdown使用電郵用字元「&gt;」來引用。</p>
