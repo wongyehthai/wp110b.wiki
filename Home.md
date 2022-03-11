@@ -1,2 +1,2 @@
-1.(Markdown语法)[Markdown语法]
+1.[Markdown语法](Markdown语法)
 2.
